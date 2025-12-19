@@ -1,0 +1,39 @@
+# Node modules
+frontend/node_modules
+frontend/dist
+frontend/.vite
+
+# Python
+backend/__pycache__
+backend/*.pyc
+backend/*.pyo
+backend/*.pyd
+backend/.Python
+backend/env
+backend/venv
+backend/ENV
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git
+.git
+.gitignore
+
+# Data files
+*.json
+!frontend/package.json
+!frontend/package-lock.json
+
+# Logs
+*.log
+
+# Documentation
+README.md

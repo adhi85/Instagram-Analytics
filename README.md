@@ -17,7 +17,9 @@ A privacy-focused web application to analyze your Instagram followers and follow
 - 🤝 **Mutual Followers**: View your mutual connections
 - 🔍 **Search Functionality**: Quickly find specific users in any list
 - 🔗 **Direct Links**: Click to view profiles directly on Instagram - So you can directly unfollow.😂
-
+![alt text](assets/image.png)
+![alt text](assets/image2.png)
+![alt text](assets/image3.png)
 ## 🚀 Getting Started
 
 ### Prerequisites
@@ -40,13 +42,13 @@ git clone https://github.com/yourusername/instagram-analytics.git
 cd instagram-analytics
 
 # Start the containers
-docker-compose up -d
+docker compose up -d
 ```
 
 **Development Mode:**
 ```bash
 # Start with hot reload
-docker-compose -f docker-compose.dev.yml up
+docker compose -f docker-compose.dev.yml up
 ```
 
 Access the application:
@@ -93,10 +95,10 @@ npm install
 
 ```bash
 # Production mode
-docker-compose up -d
+docker compose up -d
 
 # Development mode with hot reload
-docker-compose -f docker-compose.dev.yml up
+docker compose -f docker-compose.dev.yml up
 ```
 
 #### Option 2: Manual
@@ -158,7 +160,7 @@ The application will open at `http://localhost:3000`
 ### Step 5: Locate Your Files
 
 Find these files in the extracted folder:
-- `followers_1.json` in the `CONNECTIONS/followers_and_following` folder
+- `followers_1.json` or a similar `followers.json` file in the `CONNECTIONS/followers_and_following` folder
 - `following.json` in the `CONNECTIONS/followers_and_following` folder
 
 ## 📖 How to Use
@@ -169,23 +171,6 @@ Find these files in the extracted folder:
 4. Click "Analyze"
 5. View your statistics and browse through different lists using the tabs
 
-## 🛠️ Tech Stack
-
-### Backend
-- **FastAPI**: Modern, fast web framework for building APIs
-- **Python**: Backend processing and data analysis
-- **Uvicorn**: ASGI server for running the application
-
-### Frontend
-- **React**: UI library for building the interface
-- **Vite**: Fast build tool and development server
-- **Tailwind CSS**: Utility-first CSS framework
-- **Axios**: HTTP client for API requests
-
-### DevOps
-- **Docker**: Containerization platform
-- **Docker Compose**: Multi-container orchestration
-- **Nginx**: Web server for production frontend
 
 ## 🐳 Docker Architecture
 

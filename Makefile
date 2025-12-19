@@ -11,22 +11,22 @@ help:
 	@echo "  make prod     - Start containers in production mode"
 
 build:
-	docker-compose build
+	docker compose build
 
 up:
-	docker-compose up -d
+	docker compose up -d
 
 down:
-	docker-compose down
+	docker compose down
 
 logs:
-	docker-compose logs -f
+	docker compose logs -f
 
 clean:
-	docker-compose down -v --rmi all
+	docker compose down -v --rmi all
 
 dev:
-	docker-compose -f docker-compose.dev.yml up
+	docker compose -f docker-compose.dev.yml up
 
 prod:
-	docker-compose up -d
+	docker compose up -d

@@ -1,6 +1,3 @@
-# Multi-stage build for production
-
-# Backend stage
 FROM python:3.11-slim as backend
 
 WORKDIR /app/backend
